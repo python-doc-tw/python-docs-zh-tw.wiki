@@ -2,7 +2,8 @@
 
 - 給翻譯者
   - [使用 Transifex 翻譯](How-to-translate-(on-Transifex))
-- 各種形式的 build doc 
+- 建立翻譯後的文件需知
   - [本地端 build doc](How-to-build-the-doc-locally)
-- [給管理者](For-maintainer)
-
+- 給管理者
+  - [更新專案](Project-update)
+  - 建立新 Python 版本專案
