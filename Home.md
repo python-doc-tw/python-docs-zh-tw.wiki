@@ -2,6 +2,7 @@
 
 - 給翻譯者
   - [使用 Transifex 翻譯](How-to-translate-(on-Transifex))
+  - [翻譯守則](Translation-Guideline)
 - 建立翻譯後的文件需知
   - [本地端 build doc](How-to-build-the-doc-locally)
 - 給管理者
