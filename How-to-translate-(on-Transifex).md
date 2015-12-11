@@ -1,7 +1,8 @@
 ## 翻譯教學
+翻譯的格式與規定請參考[翻譯守則](Translation-Guideline)。
+
 
 ### 使用 Transifex Web 介面
-
 Transifex 帳號登入之後，選擇 [python-35-tw > Chinese Traditional (zh-Hant)](https://www.transifex.com/python-tw-doc/python-35-tw/translate/#zh-Hant) 
 
 ![](http://i.imgur.com/jUPBUmE.png)
