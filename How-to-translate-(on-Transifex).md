@@ -1,5 +1,5 @@
 ## 翻譯教學
-翻譯的格式與規定請參考[翻譯守則](Translation-Guideline)。
+翻譯的格式與規定請參考[翻譯守則](Translation-guideline)。
 
 
 ### 使用 Transifex Web 介面
