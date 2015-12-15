@@ -12,9 +12,9 @@
 6. 在翻譯名稱不常用或不確定的情形，宜用刮號註解或直接保留原文。單頁只要首次出現有註解即可。<br>
    例如：正規表示式（regular expression）、可攜式網路圖形（Portable Network Graphics）。<br>
    例如：Network News Transfer Protocol。
-7. 要保留 rst 格式（如：超連結名稱）
-8. po 檔單行不應超過 79 字元寬度（Transifex 會自動處理）
-9.（暫定）高頻詞保留原文。因為翻譯後不一定能較好理解市面上 Python 的文章。
+7. 要保留 rst 格式（如：超連結名稱） 
+8. po 檔單行不應超過 79 字元寬度（Transifex 會自動處理） 
+9. （暫定）高頻詞保留原文。因為翻譯後不一定能較好理解市面上 Python 的文章。
    這些高頻詞會在 [Glossary] 中加上原文。<br>
    例如：int、float、str、bytes、list、tuple、dict、set、iterator、generator、iterable
 
