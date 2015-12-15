@@ -6,9 +6,41 @@
   例如：Python is supported by Python Software Foundation (PSF).
 - 中英文交雜時要插入空白；符號英文間不用。<br>
   例如：使用 CPU 運算、使用「CPU」運算。
+- 專有名詞應該參考 Transifex 上 [Glossary] 裡對照表的翻譯方式。
 - 專有名詞可以選擇不翻譯。<br>
   例如：CPU、Unicode。
 - 在翻譯名稱不常用或不確定的情形，宜用刮號註解或直接保留原文。單頁只要首次出現有註解即可。<br>
   例如：正規表示式（regular expression）、可攜式網路圖形（Portable Network Graphics）。<br>
   例如：Network News Transfer Protocol。
 - po 檔單行不應超過 79 字元寬度（Transifex 會自動處理）
+
+[Glossary]: https://www.transifex.com/python-tw-doc/python-35-tw/glossary/zh-Hant/
+
+## rst 語法注意事項
+
+- ```:xxx:`...```` 即為 rst 的語法，應該在譯文中保留。
+- rst 諸多語法需要保留前後的空白。在中文裡，該空白可以用 `\ ` 來取代，製造一個沒有寬度的分隔符號。<br>
+  例如：
+
+  ```
+  For more information, please see :ref:`detail-instruction`.
+  ```
+
+  翻譯為
+
+  ```
+  更多資訊請參考\ :ref:`detail-instruction`\ 。
+  ```
+
+- 超連結語法該要在譯文中保留原字串。<br>
+  例如：
+
+  ```
+  `Documentation bugs`_ on the Python issue tracker
+  ```
+  
+  應更改為 
+
+  ```
+  Python issue tracker 上\ `文件相關的錯誤 <Documentation bugs_>`_
+  ```
