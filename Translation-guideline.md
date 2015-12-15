@@ -15,7 +15,7 @@
 7. po 檔單行不應超過 79 字元寬度（Transifex 會自動處理）
 8. （實驗中）內建型別應保留原文（除該型別介紹頁與 Python 教學系列文外）。
    這些詞出現頻繁，翻譯後反正較難理解市面上 Python 的文章。
-   在 [Glossary] 中會加上 [high freq] 與原文。<br>
+   在 [Glossary] 中會加上原文。<br>
    例如：bool、int、float、str、bytes、list、tuple、dict、set、iterator、generator
 
 [Glossary]: https://www.transifex.com/python-tw-doc/python-35-tw/glossary/zh-Hant/
