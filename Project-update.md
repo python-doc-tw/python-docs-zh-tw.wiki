@@ -28,11 +28,11 @@ $ hg commit locale/zh-Hant
 
 ## 小版本更新（例：3.5.1 -> 3.5.2）
 
-```
-# git log --graph --oneline 264d571 
+```console
+$ git log --graph --oneline 264d571 
 * 264d571 Added tag v3.5.1 for changeset 37a07cee5969
 * 6d35e37 Version bump for 3.5.1 final.
 * 5754c63 Updated pydoc topics for 3.5.1 final.
 ```
 
-選擇更新到「Added tag vX.Y.Z for changeset xxxxxxxxxxx」這個 commit
+選擇更新到「Added tag vX.Y.Z for changeset xxx」這個 commit。Changeset `xxx` 對應到的是 mercurial 上 commit
