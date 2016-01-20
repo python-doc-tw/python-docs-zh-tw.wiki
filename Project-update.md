@@ -24,3 +24,15 @@ $ tx pull -l zh-Hant -r "python-35-tw.tutorial--*"  # only tutorial/* docs
 $ hg add locale/zh-Hant
 $ hg commit locale/zh-Hant
 ```
+
+
+## 小版本更新（例：3.5.1 -> 3.5.2）
+
+```
+# git log --graph --oneline 264d571 
+* 264d571 Added tag v3.5.1 for changeset 37a07cee5969
+* 6d35e37 Version bump for 3.5.1 final.
+* 5754c63 Updated pydoc topics for 3.5.1 final.
+```
+
+選擇更新到「Added tag vX.Y.Z for changeset xxxxxxxxxxx」這個 commit
