@@ -22,7 +22,7 @@ $ tx pull -l zh-Hant -r "python-35-tw.tutorial--*"  # only tutorial/* docs
 
 ```bash
 $ git add locale/zh-Hant
-$ git commit
+$ git commit -m 'Update translation'
 ```
 
 
