@@ -9,7 +9,7 @@
 4. 專有名詞應該參考 Transifex 上 [Glossary] 裡對照表的翻譯方式。
 5. 專有名詞可以選擇不翻譯。<br>
    例如：CPU、Unicode。
-6. 在翻譯名稱不常用或不確定的情形，宜用刮號註解或直接保留原文。單頁只要首次出現有註解即可。<br>
+6. 在翻譯名稱不常用或不確定的情形，宜用括號註解或直接保留原文。單頁只要首次出現有註解即可。<br>
    例如：正規表示式 (regular expression)。<br>
    例如：Network News Transfer Protocol、Portable Network Graphics（可攜式網路圖形）。
 7. 務必保留 rst 格式（如：超連結名稱） 
@@ -20,9 +20,9 @@
 
 [Glossary]: https://www.transifex.com/python-tw-doc/python-35-tw/glossary/zh-Hant/
 
-### 刮號的使用
+### 括號的使用
 
-如果刮號中的文字包含中文，使用全形刮號；如果刮號中只有英文，使用半形刮號並比照英文的形式加入前後文的空白。
+如果括號中的文字包含中文，使用全形括號；如果括號中只有英文，使用半形括號並比照英文的形式加入前後文的空白。
 
 例如：
 
