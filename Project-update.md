@@ -21,8 +21,8 @@ $ tx pull -l zh-Hant -r "python-35-tw.tutorial--*"  # only tutorial/* docs
 加入版本控制。
 
 ```bash
-$ hg add locale/zh-Hant
-$ hg commit locale/zh-Hant
+$ git add locale/zh-Hant
+$ git commit
 ```
 
 
