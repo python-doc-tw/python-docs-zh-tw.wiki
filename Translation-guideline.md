@@ -36,25 +36,25 @@
 - rst 諸多語法需要保留前後的空白。在中文裡，該空白可以用 `\ ` 來取代，製造一個沒有寬度的分隔符號。<br>
   例如：
 
-  ```
+  ```rst
   For more information, please see :ref:`detail-instruction`.
   ```
 
   翻譯為
 
-  ```
+  ```rst
   更多資訊請參考\ :ref:`detail-instruction`\ 。
   ```
 
 - 超連結語法該要在譯文中保留原字串。<br>
   例如：
 
-  ```
+  ```rst
   `Documentation bugs`_ on the Python issue tracker
   ```
   
   應更改為 
 
-  ```
+  ```rst
   Python issue tracker 上\ `文件相關的錯誤 <Documentation bugs_>`_
   ```
