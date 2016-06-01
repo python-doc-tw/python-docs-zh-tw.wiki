@@ -58,3 +58,31 @@
   ```rst
   Python issue tracker 上\ `文件相關的錯誤 <Documentation bugs_>`_
   ```
+
+  才能正確顯示為「Python issue tracker 上[文件相關的錯誤](#)」，連結與前文才不會有多餘的空白。
+
+- 舉例中有程式碼時，前一段經常為 `::` 結尾，此記號[具有特殊意義](http://www.sphinx-doc.org/en/stable/rest.html#source-code)，除了該段落結尾為冒號外，也代表下段縮排為程式碼。翻譯時應改為全型冒號，並**增加以 `::` 開頭的新段落**。<br>
+  例如：
+
+  ```rst
+  Here is an code example::
+  
+      import sys
+      print(sys.version)
+  ```
+
+  程式碼並不會出現在 Transifex (po file) 之中，故會顯示為
+
+  ```
+  Here is an code example::
+  ```
+
+  此時翻譯應為：
+
+  ```rst
+  這有個程式範例：
+
+  ::
+  ```
+
+  注意額外的空行是必須的。
