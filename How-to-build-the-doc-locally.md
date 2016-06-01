@@ -20,10 +20,9 @@ $ pip install -r requirements.txt
 ```
 
 ### Build doc
-先將 po 檔編譯成 mo 檔，再輸出 HTML 文件。
+將 po 檔編譯成 mo 檔並輸出 HTML 文件。
 
 ```
-$ sphinx-intl build -l zh-Hant
-$ make -e SPHINXOPTS="-D language='zh-Hant'" html
+$ sphinx-build -b html -d build/doctrees -D language=zh_Hant . build/html 
 ```
 
