@@ -35,4 +35,17 @@ $ git log --graph --oneline 264d571
 * 5754c63 Updated pydoc topics for 3.5.1 final.
 ```
 
-選擇更新到「Added tag vX.Y.Z for changeset xxx」這個 commit。Changeset `xxx` 對應到的是 mercurial 上 commit
+選擇更新到「Added tag vX.Y.Z for changeset xxx」這個 commit。Changeset `xxx` 對應到的是 mercurial 上 commit。
+
+```console
+$ git remote add upstream https://github.com/python/cpython.git
+$ git fetch upstream 3.5
+$ git merge 7aafe3c4fbff73590de183f095f1d32feeadc450
+```
+
+更新翻譯原文 pot 檔並上傳至 Transifex（需要一段時間）：
+
+```console
+$ make gettext
+$ tx push -s
+```
